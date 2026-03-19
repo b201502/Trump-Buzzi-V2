@@ -1,0 +1,30 @@
+html, body {
+    margin: 0; padding: 0; height: 100%; width: 100%;
+    font-family: Arial, sans-serif; background: #111;
+    color: #fff; display: flex; flex-direction: column; align-items: center;
+}
+h1 { margin-top: 1rem; color: #ff4081; text-align: center; }
+#inputArea { margin: 1rem 0; display: flex; gap: 0.5rem; width: 90%; justify-content: center; flex-wrap: wrap; }
+input { flex: 1 1 60%; padding: 0.6rem; border-radius: 8px; border: none; font-size: 1rem; }
+button { padding: 0.6rem 1rem; border-radius: 8px; border: none; background: #ff4081; color: #fff; font-weight: bold; cursor: pointer; transition: all 0.2s; }
+button:hover { background: #e91e63; transform: scale(1.05); }
+ul { list-style: none; padding: 0; margin: 1rem 0; width: 95%; max-width: 600px; }
+li {
+    background: #222; margin-bottom: 0.5rem; padding: 0.8rem; border-radius: 12px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 1rem; opacity: 0; transform: translateY(20px); transition: all 0.5s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.7); position: relative; overflow: hidden;
+}
+li.show { opacity: 1; transform: translateY(0); }
+li:first-child { background: #ffeb3b; color: #000; font-weight: bold; }
+li:nth-child(2) { background: #cddc39; color: #000; font-weight: bold; }
+li:nth-child(3) { background: #ff9800; color: #000; font-weight: bold; }
+span { font-weight: bold; font-size: 1.1rem; margin-left: 0.5rem; transition: all 0.5s ease; }
+.confetti {
+    position: absolute; width: 12px; height: 12px; border-radius: 50%;
+    animation: confettiFall 2s linear forwards; pointer-events: none;
+}
+@keyframes confettiFall {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(200px) rotate(720deg); opacity: 0; }
+}
